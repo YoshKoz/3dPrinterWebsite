@@ -12,10 +12,7 @@ hr {
     font-size: 20px;
     text-align: right;
     word-spacing: 80px;
-    margin-left: 20px;
-    margin-top: 40px;
-    margin-right: 90px;
-    margin-bottom: -40px;
+    margin: 40px 90px -40px 20px;
 }
 
 
@@ -37,9 +34,7 @@ hr {
     font-family: Hack, monospace;
     text-align: left;
     font-size: 14px;
-    margin: 0 auto;
-    margin-left: 40px;
-    margin-top: 40px;
+    margin: 40px auto 0 40px;
     float: left;
 }
 
@@ -55,10 +50,7 @@ hr {
 .firstparagraph {
     font-family: Hack, monospace;
     text-align: left;
-    margin: 0 auto;
-    margin-left: 1000px;
-    margin-right: 300px;
-    margin-top: 200px;
+    margin: 200px 300px 0 1000px;
 
 }
 
@@ -84,18 +76,13 @@ hr {
 .secondparagraph {
     font-family: Hack, monospace;
     text-align: left;
-    margin: 0 auto;
-    margin-left: 300px;
-    margin-right: 1000px;
-    margin-bottom: -400px;
+    margin: 0 1000px -400px 300px;
 
 }
 .pricingbutton {
     font-family: Hack, monospace;
     text-align: left;
-    margin: 0 auto;
-    margin-top: 450px;
-    margin-left: 300px;
+    margin: 450px auto 0 300px;
 }
 
 .privpolicy {
@@ -111,9 +98,7 @@ hr {
     text-align: center;
     font-size: 25px;
     font-weight: bold;
-    margin: 0 auto;
-    margin-bottom: 20px;
-    margin-top: 500px;
+    margin: 500px auto 20px;
 }
 
 .list {
@@ -154,6 +139,6 @@ hr {
 .background-block {
     background-color: lightblue;
     opacity: 0.9;
-    width: full;
+    width: auto;
     height: 565px;
 }
