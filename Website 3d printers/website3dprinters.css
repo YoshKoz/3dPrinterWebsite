@@ -1,17 +1,37 @@
 /* Algemene stijlen */
-p {
-    font-size: 16px; /* Aangepast van 80px voor betere leesbaarheid */
-}
-
 body {
     font-family: Hack, monospace;
     margin: 0;
     padding: 0;
 }
 
+p {
+    font-size: 16px;
+}
+
 hr {
     margin-left: 600px;
     margin-right: 600px;
+}
+
+/* Fixed header met logo en navigatie */
+.fixed-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    z-index: 1000;
+    height: 80px;
+}
+
+/* Content wrapper met padding voor fixed header */
+.content-wrapper {
+    padding-top: 120px; /* Ruimte maken voor de vaste header */
 }
 
 /* Navigatie */
@@ -21,7 +41,9 @@ hr {
     font-size: 20px;
     text-align: right;
     word-spacing: 80px;
-    margin: 40px 90px -40px 20px;
+    margin-left: auto;
+    padding-right: 90px;
+    padding-top: 20px;
 }
 
 .topnav a {
@@ -36,23 +58,21 @@ hr {
 
 /* Header-elementen */
 .topimage {
-    font-family: Hack, monospace;
     float: left;
     margin-left: 20px;
-    margin-top: 20px;
-    position: fixed; /* Fixed positie om bovenaan links te blijven */
-    top: 10px;
-    left: 10px;
-    z-index: 100; /* Zorg ervoor dat het logo boven andere elementen blijft */
+}
+
+.topimage img {
+    object-fit: contain; /* Zorgt dat de afbeelding zijn verhouding behoudt */
+    width: 70px;
+    height: 70px;
 }
 
 .headtitel {
     font-family: Hack, monospace;
     text-align: left;
     font-size: 14px;
-    margin: 40px auto 0 40px;
-    float: left;
-    margin-left: 120px; /* Ruimte maken voor het logo */
+    margin-left: 20px;
 }
 
 .midtitle {
@@ -61,8 +81,8 @@ hr {
     font-size: 30px;
     margin-left: 500px;
     margin-right: 500px;
-    margin-top: 200px;
-    clear: both; /* Zorgt ervoor dat er geen float-conflicten zijn */
+    margin-top: 100px; /* Aangepast vanwege de fixed header */
+    clear: both;
 }
 
 /* Overige stijlen blijven ongewijzigd */
@@ -135,6 +155,12 @@ hr {
     text-align: left;
     font-family: Hack, monospace;
     float: left;
+}
+
+.underimage img {
+    object-fit: contain; /* Zorgt dat de afbeelding zijn verhouding behoudt */
+    width: 60px;
+    height: 60px;
 }
 
 .leftundertext {
