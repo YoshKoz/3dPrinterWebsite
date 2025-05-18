@@ -1,11 +1,20 @@
-.p {
-    font-size:80px;
+/* Algemene stijlen */
+p {
+    font-size: 16px; /* Aangepast van 80px voor betere leesbaarheid */
 }
+
+body {
+    font-family: Hack, monospace;
+    margin: 0;
+    padding: 0;
+}
+
 hr {
     margin-left: 600px;
     margin-right: 600px;
 }
 
+/* Navigatie */
 .topnav {
     font-family: Hack, monospace;
     font-weight: bold;
@@ -15,19 +24,26 @@ hr {
     margin: 40px 90px -40px 20px;
 }
 
-
-.topimage {
-    font-family: Hack, monospace;
-    float:left;
-    margin-left: 20px;
-    margin-top: 20px;
+.topnav a {
+    text-decoration: none;
+    color: #333;
+    padding: 5px 10px;
 }
 
-.dropdownmenu {
+.topnav a:hover {
+    color: cadetblue;
+}
+
+/* Header-elementen */
+.topimage {
     font-family: Hack, monospace;
-    text-align: left;
-    margin-bottom:0;
-    margin-left: -0px;
+    float: left;
+    margin-left: 20px;
+    margin-top: 20px;
+    position: fixed; /* Fixed positie om bovenaan links te blijven */
+    top: 10px;
+    left: 10px;
+    z-index: 100; /* Zorg ervoor dat het logo boven andere elementen blijft */
 }
 
 .headtitel {
@@ -36,6 +52,7 @@ hr {
     font-size: 14px;
     margin: 40px auto 0 40px;
     float: left;
+    margin-left: 120px; /* Ruimte maken voor het logo */
 }
 
 .midtitle {
@@ -45,20 +62,27 @@ hr {
     margin-left: 500px;
     margin-right: 500px;
     margin-top: 200px;
+    clear: both; /* Zorgt ervoor dat er geen float-conflicten zijn */
+}
+
+/* Overige stijlen blijven ongewijzigd */
+.dropdownmenu {
+    font-family: Hack, monospace;
+    text-align: left;
+    margin-bottom: 0;
+    margin-left: -0px;
 }
 
 .firstparagraph {
     font-family: Hack, monospace;
     text-align: left;
     margin: 200px 300px 0 1000px;
-
 }
 
 .sendbutton {
     margin-left: 808px;
-    margin-top:-180px;
+    margin-top: -180px;
     padding-left: 300px;
-    
 }
 
 .image1 {
@@ -68,17 +92,16 @@ hr {
 }
 
 .image2 {
-    margin-left:1050px;
-    margin-top:-400px;
-
+    margin-left: 1050px;
+    margin-top: -400px;
 }
 
 .secondparagraph {
     font-family: Hack, monospace;
     text-align: left;
     margin: 0 1000px -400px 300px;
-
 }
+
 .pricingbutton {
     font-family: Hack, monospace;
     text-align: left;
@@ -104,7 +127,7 @@ hr {
 .list {
     font-family: Hack, monospace;
     text-align: left;
-    margin-bottom:200px;
+    margin-bottom: 200px;
     margin-left: 650px;
 }
 
@@ -127,7 +150,7 @@ hr {
     margin-left: 650px;
     margin-bottom: 250px;
     margin-top: -180px;
-    max-height: 200px;  
+    max-height: 200px;
     opacity: 50%;
 }
 
