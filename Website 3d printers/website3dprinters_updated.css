@@ -1,0 +1,286 @@
+/* Algemene stijlen */
+body {
+    font-family: Hack, monospace;
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    font-size: 16px;
+}
+
+hr {
+    margin-left: 600px;
+    margin-right: 600px;
+}
+
+/* Fixed header met logo en navigatie */
+.fixed-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    z-index: 1000;
+    height: 80px;
+}
+
+/* Content wrapper met padding voor fixed header */
+.content-wrapper {
+    padding-top: 120px; /* Ruimte maken voor de vaste header */
+}
+
+/* Navigatie */
+.topnav {
+    font-family: Hack, monospace;
+    font-weight: bold;
+    font-size: 20px;
+    text-align: right;
+    word-spacing: 80px;
+    margin-left: auto;
+    padding-right: 90px;
+    padding-top: 20px;
+}
+
+.topnav a {
+    text-decoration: none;
+    color: #333;
+    padding: 5px 10px;
+}
+
+.topnav a:hover {
+    color: cadetblue;
+}
+
+/* Header-elementen */
+.topimage {
+    float: left;
+    margin-left: 20px;
+}
+
+.topimage img {
+    object-fit: contain; /* Zorgt dat de afbeelding zijn verhouding behoudt */
+    width: 70px;
+    height: 70px;
+}
+
+.headtitel {
+    font-family: Hack, monospace;
+    text-align: left;
+    font-size: 14px;
+    margin-left: 20px;
+}
+
+.midtitle {
+    font-family: Hack, monospace;
+    text-align: center;
+    font-size: 30px;
+    margin-left: 500px;
+    margin-right: 500px;
+    margin-top: 100px; /* Aangepast vanwege de fixed header */
+    clear: both;
+}
+
+/* Button styles to replace inline styles */
+.btn {
+    background-color: cadetblue;
+    padding: 10px 15px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-family: Hack, monospace;
+    font-weight: bold;
+}
+
+.sendbutton .btn {
+    width: 150px;
+    height: 40px;
+}
+
+/* Form input styles */
+.form-input {
+    width: 600px;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+}
+
+/* Overige stijlen blijven ongewijzigd */
+.dropdownmenu {
+    font-family: Hack, monospace;
+    text-align: left;
+    margin-bottom: 0;
+    margin-left: -0px;
+}
+
+.firstparagraph {
+    font-family: Hack, monospace;
+    text-align: left;
+    margin: 200px 300px 0 1000px;
+}
+
+.sendbutton {
+    margin-left: 808px;
+    margin-top: -180px;
+    padding-left: 300px;
+}
+
+.image1 {
+    margin-top: -350px;
+    margin-left: 40px;
+    margin-bottom: 200px;
+}
+
+.image1 img, .image2 img {
+    max-width: 100%;
+    height: auto;
+}
+
+.image2 {
+    margin-left: 1050px;
+    margin-top: -400px;
+}
+
+.secondparagraph {
+    font-family: Hack, monospace;
+    text-align: left;
+    margin: 0 1000px -400px 300px;
+}
+
+.pricingbutton {
+    font-family: Hack, monospace;
+    text-align: left;
+    margin: 450px auto 0 300px;
+}
+
+.privpolicy {
+    font-family: Hack, monospace;
+    text-align: right;
+    margin-right: 10px;
+    margin-top: -50px;
+    opacity: 50%;
+}
+
+.getintouchbar {
+    font-family: Hack, monospace;
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+    margin: 500px auto 20px;
+}
+
+.list {
+    font-family: Hack, monospace;
+    text-align: left;
+    margin-bottom: 200px;
+    margin-left: 650px;
+}
+
+.underimage {
+    text-align: left;
+    font-family: Hack, monospace;
+    float: left;
+}
+
+.underimage img {
+    object-fit: contain; /* Zorgt dat de afbeelding zijn verhouding behoudt */
+    width: 60px;
+    height: 60px;
+}
+
+.leftundertext {
+    text-align: left;
+    font-family: Hack, monospace;
+    margin-left: 80px;
+    opacity: 50%;
+}
+
+.placeholdertextarea {
+    text-align: left;
+    font-family: Hack, monospace;
+    margin-left: 650px;
+    margin-bottom: 250px;
+    margin-top: -180px;
+    max-height: 200px;
+    opacity: 50%;
+}
+
+.container {
+    width: 580px;
+    height: 200px;
+}
+
+.background-block {
+    background-color: lightblue;
+    opacity: 0.9;
+    width: auto;
+    height: 565px;
+}
+
+/* Responsive design */
+@media (max-width: 1200px) {
+    .firstparagraph, .secondparagraph {
+        margin: 50px auto;
+        width: 80%;
+        text-align: center;
+    }
+    
+    .image1, .image2 {
+        margin: 50px auto;
+        width: 80%;
+        text-align: center;
+    }
+    
+    .pricingbutton {
+        margin: 20px auto;
+        text-align: center;
+    }
+    
+    .list, .placeholdertextarea {
+        margin-left: auto;
+        margin-right: auto;
+        width: 80%;
+        text-align: center;
+    }
+    
+    .sendbutton {
+        margin: 20px auto;
+        padding: 0;
+        text-align: center;
+    }
+    
+    hr {
+        margin-left: 20%;
+        margin-right: 20%;
+    }
+    
+    .midtitle {
+        margin-left: 10%;
+        margin-right: 10%;
+    }
+}
+
+@media (max-width: 768px) {
+    .topnav {
+        word-spacing: 20px;
+        padding-right: 20px;
+    }
+    
+    .fixed-header {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+    }
+    
+    .content-wrapper {
+        padding-top: 180px;
+    }
+    
+    .form-input, .container {
+        width: 90%;
+    }
+}

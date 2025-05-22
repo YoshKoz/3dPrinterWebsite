@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="nl">
 <head>
@@ -10,118 +9,141 @@
     <title>Yoshi's Cool 3D Printer</title>
 </head>
 <body>
-<main>
-    <!---navigatie bar-->
-    <div class="topnav">
-        <a href="#about">About</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#yoshi">Yoshi</a>
-        <a href="#contact">Contact</a>
-    </div>
-    <!--head titel-->
+<!-- Fixed header structure -->
+<header class="fixed-header">
     <div class="topimage">
-        <img src="https://seeklogo.com/images/Y/yoshi-logo-15F601923A-seeklogo.com.png" width="90" height="120" alt="Yoshi logo1">
+        <img src="https://seeklogo.com/images/Y/yoshi-logo-15F601923A-seeklogo.com.png" alt="Yoshi logo1">
     </div>
     <div class="headtitel">
         <h1>Yoshi's Cool 3D Printer</h1>
     </div>
-    <!--2de titel-->
-    <div class="midtitle" id="home">
-        <h1>The Prusa Mini</h1>
-        <h6>Fusce sapien justo, molestie id quam quis, lacinia tempor nisl.
-            Donec in suscipit diam. Donec vehicula eleifend tempus. Suspendisse potenti. Cras sit amet tellus tortor.
-            Vivamus dapibus, dui quis imperdiet commodo, mauris massa auctor dolor, vel placerat augue qum et urna.
-        </h6>
-    </div>
-    <hr>
-    <!--eerste paragraph-->
-    <div class="firstparagraph" id="about">
-        <h1>Introduction Paragraph</h1>
-        <h4>Fusce sapien justo, molestie id quam quis, lacinia tempor nisl.
-            Donec in suscipit diam. Donec vehicula eleifend tempus. Suspendisse potenti. Cras sit amet tell
-        </h4>
-        <button type="button" style="background-color: cadetblue;">ABOUT THE PRINTER</button>
-    </div>
-    <!--first big picture-->
-    <div class="image1">
-        <img src="https://blog.geohey.com/content/images/2018/07/undraw_analysis_4jis-1.png"
-             width="800" height="600" alt="Analysis graph">
-    </div>
-    <!--tweede paragraph-->
-    <div class="secondparagraph" id="pricing">
-        <h1>Intro to Pricing</h1>
-        <h4>Fusce sapien justo, molestie id quam quis, lacinia tempor nisl.
-            Donec in suscipit diam. Donec vehicula eleifend tempus. Suspendisse potenti. Cras sit amet tell
-        </h4>
-    </div>
-    <div class="pricingbutton">
-        <button type="button" style="background-color:cadetblue;">SEE PRICING</button>
-    </div>
-    <!--second big picture-->
-    <div class="image2">
-        <img src="https://blog.geohey.com/content/images/2018/07/undraw_analysis_4jis-1.png"
-             width="800" height="600" alt="Analysis graph">
-    </div>
-    <!-- Yoshi section -->
-    <div class="midtitle" id="yoshi">
-        <h1>About Yoshi</h1>
-        <h6>Fusce sapien justo, molestie id quam quis, lacinia tempor nisl.
-            Donec in suscipit diam. Donec vehicula eleifend tempus. Suspendisse potenti. Cras sit amet tellus tortor.
-            Vivamus dapibus, dui quis imperdiet commodo, mauris massa auctor dolor.
-        </h6>
-    </div>
-    <hr>
-    <!-- Get in touch! bar-->
-    <div class="getintouchbar" id="contact">
-        <h1>Get in touch!</h1>
-    </div>
-    <!-- the list-->
-    <div class="background-block">
-        <div class="list">
-            <p>Name</p>
-            <label>
-                <input style="width: 600px;" type="text" placeholder=" ">
-            </label>
-            <p>Email</p>
-            <label>
-                <input style="width: 600px;" type="text" placeholder=" ">
-            </label>
-            <div class="dropdownmenu">
-                <p>How do you know about me?</p>
-                <label for="browsers"></label><select name="browsers" id="browsers" style="width: 600px;">
-                    <option value="Google">Google</option>
-                    <option value="Firefox">Firefox</option>
-                    <option value="Yourmom">Your Mom</option>
-                    <option value="Yourdad">Your Dad</option>
-                </select>
-            </div>
-            <p>Message</p>
-        </div>
-        <div class="placeholdertextarea">
-            <div class="container">
-                <div class="sub-container">
-                    <label for="messagearea"></label><textarea id="messagearea" rows="7" cols="50" placeholder="Placeholder Text"></textarea>
-                </div>
-            </div>
+    <nav class="topnav">
+        <a href="#about">About</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#yoshi">Yoshi</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="content-wrapper">
+    <main>
+        <!-- Hoofdtitel sectie -->
+        <section class="midtitle" id="home">
+            <h2>The Prusa Mini</h2>
+            <p>Fusce sapien justo, molestie id quam quis, lacinia tempor nisl.
+                Donec in suscipit diam. Donec vehicula eleifend tempus. Suspendisse potenti. Cras sit amet tellus tortor.
+                Vivamus dapibus, dui quis imperdiet commodo, mauris massa auctor dolor, vel placerat augue qum et urna.
+            </p>
+        </section>
+        <hr>
+
+        <!-- About sectie met afbeelding -->
+        <div class="content-section">
+            <figure class="image1">
+                <img src="https://blog.geohey.com/content/images/2018/07/undraw_analysis_4jis-1.png"
+                     alt="Analysis graph">
+            </figure>
+
+            <section class="firstparagraph" id="about">
+                <h2>Introduction Paragraph</h2>
+                <p>Fusce sapien justo, molestie id quam quis, lacinia tempor nisl.
+                    Donec in suscipit diam. Donec vehicula eleifend tempus. Suspendisse potenti. Cras sit amet tell
+                </p>
+                <button type="button" class="btn">ABOUT THE PRINTER</button>
+            </section>
         </div>
 
-        <!-- send button-->
-        <div class="sendbutton">
-            <button type="submit" value="send" style="width: 150px; height: 40px; background-color: cadetblue;">SEND</button>
+        <!-- Pricing sectie met afbeelding -->
+        <div class="content-section">
+            <section class="secondparagraph" id="pricing">
+                <h2>Intro to Pricing</h2>
+                <p>Fusce sapien justo, molestie id quam quis, lacinia tempor nisl.
+                    Donec in suscipit diam. Donec vehicula eleifend tempus. Suspendisse potenti. Cras sit amet tell
+                </p>
+                <div class="pricingbutton">
+                    <button type="button" class="btn">SEE PRICING</button>
+                </div>
+            </section>
+
+            <figure class="image2">
+                <img src="https://blog.geohey.com/content/images/2018/07/undraw_analysis_4jis-1.png"
+                     alt="Analysis graph">
+            </figure>
         </div>
-    </div>
+
+        <!-- Yoshi section -->
+        <section class="midtitle" id="yoshi">
+            <h2>About Yoshi</h2>
+            <p>Fusce sapien justo, molestie id quam quis, lacinia tempor nisl.
+                Donec in suscipit diam. Donec vehicula eleifend tempus. Suspendisse potenti. Cras sit amet tellus tortor.
+                Vivamus dapibus, dui quis imperdiet commodo, mauris massa auctor dolor.
+            </p>
+        </section>
+        <hr>
+
+        <!-- Contact sectie - blauwe balk met Get in touch BINNEN de balk -->
+        <section class="background-block" id="contact">
+            <!-- Get in touch titel BINNEN de blauwe balk -->
+            <div class="getintouchbar">
+                <h2>Get in touch!</h2>
+            </div>
+
+            <!-- Formulier -->
+            <form action="#" method="post">
+                <div class="list">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input id="name" type="text" placeholder=" " class="form-input name-input">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input id="email" type="email" placeholder=" " class="form-input email-input">
+                    </div>
+
+                    <div class="form-group dropdownmenu">
+                        <label for="browsers">How do you know about me?</label>
+                        <select name="browsers" id="browsers" class="form-input dropdown-select">
+                            <option value="Google">Google</option>
+                            <option value="Firefox">Firefox</option>
+                            <option value="Yourmom">Your Mom</option>
+                            <option value="Yourdad">Your Dad</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="messagearea">Message</label>
+                    </div>
+                </div>
+
+                <div class="placeholdertextarea">
+                    <textarea id="messagearea" class="message-area" rows="7" cols="50" placeholder="Placeholder Text"></textarea>
+                </div>
+
+                <!-- send button-->
+                <div class="sendbutton">
+                    <button type="submit" class="btn submit-btn">SEND</button>
+                </div>
+            </form>
+        </section>
+    </main>
+</div>
+
+<footer>
     <!-- onderbarretje-->
     <div class="underimage">
-        <img src="https://seeklogo.com/images/Y/yoshi-logo-15F601923A-seeklogo.com.png" width="60" height="80" alt="Yoshi logo">
+        <img src="https://seeklogo.com/images/Y/yoshi-logo-15F601923A-seeklogo.com.png" alt="Yoshi logo">
     </div>
+
     <!-- leftundertext-->
     <div class="leftundertext">
-        <h1>Yoshi's Cool 3D Printer</h1>
+        <h3>Yoshi's Cool 3D Printer</h3>
     </div>
+
     <!-- privacy policy-->
-    <footer class="privpolicy">
-        <h1>Privacy Policy</h1>
-    </footer>
-</main>
+    <div class="privpolicy">
+        <p>Privacy Policy</p>
+    </div>
+</footer>
 </body>
 </html>
