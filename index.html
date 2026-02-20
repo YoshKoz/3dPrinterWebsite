@@ -10,6 +10,8 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer">
     <link rel="stylesheet" href="website3dprinters.css">
     <title>Yoshi's Cool 3D Printer</title>
 </head>
@@ -24,24 +26,30 @@
             <h1>Yoshi's Cool 3D Printer</h1>
         </div>
         <nav class="topnav" role="navigation" aria-label="Main navigation">
-            <a href="#about">About</a>
-            <a href="#pricing">Pricing</a>
-            <a href="#yoshi">Yoshi</a>
-            <a href="#contact">Contact</a>
+            <a href="#about"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> About</a>
+            <a href="#pricing"><i class="fa-solid fa-tags" aria-hidden="true"></i> Pricing</a>
+            <a href="#yoshi"><i class="fa-solid fa-user-gear" aria-hidden="true"></i> Yoshi</a>
+            <a href="#contact"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Contact</a>
         </nav>
     </header>
 
     <div class="content-wrapper">
         <main>
             <section class="midtitle" id="home">
-                <p class="badge">Trusted local print shop</p>
+                <p class="badge"><i class="fa-solid fa-shield-heart" aria-hidden="true"></i> Trusted local print shop
+                </p>
                 <h2>The Prusa Mini+</h2>
                 <p>Precision FDM printing for prototypes, replacement parts, and custom designs. Fast turnaround, clear
                     pricing, and dependable quality for every order.</p>
                 <div class="quickstats" aria-label="Business highlights">
-                    <div><strong>24h</strong><span>Rush option</span></div>
-                    <div><strong>200+</strong><span>Parts printed</span></div>
-                    <div><strong>4.9/5</strong><span>Customer rating</span></div>
+                    <div><i class="fa-solid fa-bolt" aria-hidden="true"></i><strong>24h</strong><span>Rush option</span>
+                    </div>
+                    <div><i class="fa-solid fa-cubes" aria-hidden="true"></i><strong>200+</strong><span>Parts
+                            printed</span>
+                    </div>
+                    <div><i class="fa-solid fa-star" aria-hidden="true"></i><strong>4.9/5</strong><span>Customer
+                            rating</span>
+                    </div>
                 </div>
             </section>
             <hr>
@@ -52,30 +60,34 @@
                         alt="Analysis graph" width="450" height="300" loading="lazy">
                 </figure>
                 <section class="firstparagraph" id="about">
-                    <h2>About the Printer</h2>
+                    <h2><i class="fa-solid fa-print" aria-hidden="true"></i> About the Printer</h2>
                     <p>The Prusa Mini+ offers excellent detail, repeatability, and reliability. It is ideal for
                         mechanical parts, fit tests, school projects, and one-off functional pieces.</p>
                     <ul class="feature-list">
-                        <li>Layer heights from 0.05 mm</li>
-                        <li>PLA, PETG, and TPU material options</li>
-                        <li>Free printability check before production</li>
+                        <li><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Layer heights from 0.05 mm</li>
+                        <li><i class="fa-solid fa-flask" aria-hidden="true"></i> PLA, PETG, and TPU material options
+                        </li>
+                        <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Free printability check before
+                            production</li>
                     </ul>
-                    <button type="button" class="btn">ABOUT THE PRINTER</button>
+                    <button type="button" class="btn"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i> ABOUT
+                        THE PRINTER</button>
                 </section>
             </div>
 
             <div class="content-section">
                 <section class="secondparagraph" id="pricing">
-                    <h2>Pricing</h2>
+                    <h2><i class="fa-solid fa-receipt" aria-hidden="true"></i> Pricing</h2>
                     <p>Simple pricing based on material use, print time, and complexity. No hidden costs and clear quote
                         updates if your model needs support or revision.</p>
                     <div class="price-tags" aria-label="Pricing tiers">
-                        <span>Starter from $12</span>
-                        <span>Popular from $25</span>
-                        <span>Premium from $45</span>
+                        <span><i class="fa-solid fa-seedling" aria-hidden="true"></i> Starter from $12</span>
+                        <span><i class="fa-solid fa-fire" aria-hidden="true"></i> Popular from $25</span>
+                        <span><i class="fa-solid fa-gem" aria-hidden="true"></i> Premium from $45</span>
                     </div>
                     <div class="pricingbutton">
-                        <button type="button" class="btn">SEE PRICING</button>
+                        <button type="button" class="btn"><i class="fa-solid fa-magnifying-glass-dollar"
+                                aria-hidden="true"></i> SEE PRICING</button>
                     </div>
                 </section>
                 <figure class="image2">
@@ -85,7 +97,7 @@
             </div>
 
             <section class="midtitle" id="yoshi">
-                <h2>About Yoshi</h2>
+                <h2><i class="fa-solid fa-user-astronaut" aria-hidden="true"></i> About Yoshi</h2>
                 <p>Yoshi focuses on practical 3D printing with clear communication. You get support from idea to
                     finished part, whether you are a student, maker, or small business.</p>
             </section>
@@ -93,25 +105,26 @@
 
             <section class="background-block" id="contact">
                 <div class="getintouchbar">
-                    <h2>Get in touch!</h2>
+                    <h2><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Get in touch!</h2>
                     <p>Share your project details and get a response with timeline and material recommendations.</p>
                 </div>
                 <form action="#" method="post" autocomplete="on">
                     <div class="list">
                         <div class="form-group">
-                            <label for="name">Name</label>
+                            <label for="name"><i class="fa-solid fa-user" aria-hidden="true"></i> Name</label>
                             <input id="name" name="name" type="text" placeholder="Your full name"
                                 class="form-input name-input" required autocomplete="name">
                         </div>
                         <div class="form-group">
-                            <label for="email">Email</label>
+                            <label for="email"><i class="fa-solid fa-at" aria-hidden="true"></i> Email</label>
                             <input id="email" name="email" type="email" placeholder="you@example.com"
                                 class="form-input email-input" required autocomplete="email">
                         </div>
                         <div class="form-group dropdownmenu">
-                            <label for="browsers">How did you hear about us?</label>
+                            <label for="browsers"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i> How did you
+                                hear about us?</label>
                             <select name="browsers" id="browsers" class="form-input dropdown-select" required>
-                                <option value="">Select...</option>
+                                <option value="">Choose one option</option>
                                 <option value="Google">Google</option>
                                 <option value="Friend">Friend</option>
                                 <option value="Social">Social media</option>
@@ -119,13 +132,16 @@
                             </select>
                         </div>
                         <div class="form-group">
-                            <label for="messagearea">Message</label>
+                            <label for="messagearea"><i class="fa-solid fa-comment-dots" aria-hidden="true"></i>
+                                Message</label>
                             <textarea id="messagearea" name="message" class="message-area" rows="7" cols="50"
-                                placeholder="Part size, material, quantity, deadline..." required></textarea>
+                                placeholder="Example: 120x80x30 mm, PETG, quantity 4, needed by March 12."
+                                required></textarea>
                         </div>
                     </div>
                     <div class="sendbutton">
-                        <button type="submit" class="btn submit-btn">SEND</button>
+                        <button type="submit" class="btn submit-btn"><i class="fa-solid fa-paper-plane"
+                                aria-hidden="true"></i> SEND</button>
                     </div>
                 </form>
             </section>
@@ -141,7 +157,7 @@
             <h3>Yoshi's Cool 3D Printer</h3>
         </div>
         <div class="privpolicy">
-            <a href="#" tabindex="0">Privacy Policy</a>
+            <a href="#" tabindex="0"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Privacy Policy</a>
         </div>
     </footer>
 </body>

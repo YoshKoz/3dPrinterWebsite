@@ -1,0 +1,20 @@
+{
+  "liveServer.settings.root": "/",
+  "liveServer.settings.wait": 1500,
+  "liveServer.settings.ignoreFiles": [
+    "**/.git/**",
+    "**/.github/**",
+    "**/.idea/**",
+    "**/.vscode/**",
+    "**/node_modules/**",
+    "**/*.tmp",
+    "**/*.swp",
+    "**/*~"
+  ],
+  "files.watcherExclude": {
+    "**/.git/**": true,
+    "**/.idea/**": true,
+    "**/.vscode/**": true,
+    "**/node_modules/**": true
+  }
+}
