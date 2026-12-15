@@ -1,4 +1,5 @@
 {
+  "editor.fontFamily": "Hack, monospace",
   "liveServer.settings.root": "/",
   "liveServer.settings.wait": 1500,
   "liveServer.settings.ignoreFiles": [
