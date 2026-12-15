@@ -575,3 +575,99 @@ footer {
         text-align: center;
     }
 }
+
+/* Pricing dialog (native <dialog>, opened via Invoker Commands) */
+.pricing-dialog {
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 28px;
+    width: min(92vw, 460px);
+    color: var(--text);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+    margin: auto;
+}
+
+.pricing-dialog::backdrop {
+    background: rgba(17, 34, 51, 0.55);
+    backdrop-filter: blur(3px);
+}
+
+.pricing-dialog[open] {
+    animation: dialog-in 0.2s ease;
+}
+
+@keyframes dialog-in {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+}
+
+.pricing-dialog h2 {
+    margin: 0 0 16px;
+    font-size: 1.4rem;
+}
+
+.price-list {
+    list-style: none;
+    margin: 0 0 12px;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+}
+
+.price-list li {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    padding: 12px 14px;
+    background: var(--surface-soft);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+
+.price-list span {
+    font-family: "JetBrains Mono", monospace;
+    font-weight: 600;
+    color: var(--primary);
+}
+
+.price-list small {
+    grid-column: 1 / -1;
+    color: var(--muted);
+}
+
+.price-note {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin: 0 0 20px;
+}
+
+.dialog-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.btn-ghost {
+    background: transparent;
+    color: var(--primary);
+    border: 1px solid var(--primary);
+    box-shadow: none;
+}
+
+.btn-ghost:hover,
+.btn-ghost:focus-visible {
+    background: var(--surface-soft);
+    color: var(--primary-dark);
+}
+
+a.btn {
+    text-decoration: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .pricing-dialog[open] {
+        animation: none;
+    }
+}

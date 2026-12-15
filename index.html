@@ -19,8 +19,11 @@
 <body>
     <header class="fixed-header" role="banner">
         <div class="topimage">
-            <img src="images/yoshi-logo.png" alt="Yoshi logo" width="70"
-                height="70" loading="lazy">
+            <picture>
+                <source type="image/webp" srcset="images/yoshi-logo-70.webp 1x, images/yoshi-logo-140.webp 2x">
+                <img src="images/yoshi-logo-70.png" srcset="images/yoshi-logo-70.png 1x, images/yoshi-logo-140.png 2x"
+                    alt="Yoshi logo" width="70" height="70" fetchpriority="high">
+            </picture>
         </div>
         <div class="headtitel">
             <h1>Yoshi's Cool 3D Printer</h1>
@@ -86,8 +89,8 @@
                         <span><i class="fa-solid fa-gem" aria-hidden="true"></i> Premium from $45</span>
                     </div>
                     <div class="pricingbutton">
-                        <button type="button" class="btn"><i class="fa-solid fa-magnifying-glass-dollar"
-                                aria-hidden="true"></i> SEE PRICING</button>
+                        <button type="button" class="btn" command="show-modal" commandfor="pricing-dialog"><i
+                                class="fa-solid fa-magnifying-glass-dollar" aria-hidden="true"></i> SEE PRICING</button>
                     </div>
                 </section>
                 <figure class="image2">
@@ -148,10 +151,28 @@
         </main>
     </div>
 
+    <dialog id="pricing-dialog" class="pricing-dialog" closedby="any" aria-labelledby="pricing-dialog-title">
+        <h2 id="pricing-dialog-title"><i class="fa-solid fa-receipt" aria-hidden="true"></i> Pricing</h2>
+        <ul class="price-list">
+            <li><strong>Starter</strong> <span>from $12</span> <small>Small, simple parts</small></li>
+            <li><strong>Popular</strong> <span>from $25</span> <small>Mid-size or multi-part prints</small></li>
+            <li><strong>Premium</strong> <span>from $45</span> <small>Large, detailed or TPU/PETG jobs</small></li>
+        </ul>
+        <p class="price-note">Final quote depends on material use, print time, and complexity.</p>
+        <div class="dialog-actions">
+            <a class="btn" href="#contact" command="close" commandfor="pricing-dialog"><i class="fa-solid fa-paper-plane"
+                    aria-hidden="true"></i> GET A QUOTE</a>
+            <button type="button" class="btn btn-ghost" command="close" commandfor="pricing-dialog" autofocus>CLOSE</button>
+        </div>
+    </dialog>
+
     <footer>
         <div class="underimage">
-            <img src="images/yoshi-logo.png" alt="Yoshi logo" width="60"
-                height="60" loading="lazy">
+            <picture>
+                <source type="image/webp" srcset="images/yoshi-logo-70.webp 1x, images/yoshi-logo-140.webp 2x">
+                <img src="images/yoshi-logo-70.png" srcset="images/yoshi-logo-70.png 1x, images/yoshi-logo-140.png 2x"
+                    alt="Yoshi logo" width="60" height="60" loading="lazy">
+            </picture>
         </div>
         <div class="leftundertext">
             <h3>Yoshi's Cool 3D Printer</h3>
